@@ -1,5 +1,5 @@
-import 'package:gerenciador_financeiro/gerenciador_financeiro.dart' as gerenciador_financeiro;
+import 'package:gerenciador_financeiro/app.dart';
 
-void main(List<String> arguments) {
-  print('Hello world: ${gerenciador_financeiro.calculate()}!');
+Future<void> main() async {
+  await AplicativoTerminal().executar();
 }

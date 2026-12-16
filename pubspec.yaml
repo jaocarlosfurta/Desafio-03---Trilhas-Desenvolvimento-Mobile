@@ -1,14 +1,10 @@
 name: gerenciador_financeiro
-description: A sample command-line application.
+description: Gerenciador financeiro de terminal em Dart (Desafio 3 - trilha Desenvolvimento Mobile).
 version: 1.0.0
-# repository: https://github.com/my_org/my_repo
+publish_to: none
 
 environment:
   sdk: ^3.14.2
-
-# Add regular dependencies here.
-dependencies:
-  path: ^1.9.0
 
 dev_dependencies:
   lints: ^6.0.0

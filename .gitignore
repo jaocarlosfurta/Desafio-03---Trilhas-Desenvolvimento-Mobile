@@ -1,3 +1,5 @@
-# https://dart.dev/tools/private-files
-# Created by `dart pub`
+# Arquivos gerados pelo Dart
 .dart_tool/
+.packages
+build/
+pubspec.lock
